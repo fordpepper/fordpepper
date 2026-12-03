@@ -1,29 +1,20 @@
 <div align="center">
-  <p><code>SMALL IDEAS · MADE ON THE INTERNET</code></p>
-  <p>🟦 curious by default &nbsp; 🟧 usually building something</p>
-  <p>
-    <a href="https://fordpepper.github.io">The project shelf ↗</a>
-  </p>
+  <p><code>🟦 &nbsp; SMALL IDEAS &nbsp;·&nbsp; BIG CURIOSITY &nbsp; 🟧</code></p>
+  <h2>A little useful. A little weird.</h2>
+  <p>Some solve an everyday annoyance; others start with a question I can't stop turning over.</p>
+  <p><a href="https://fordpepper.github.io"><strong>BROWSE THE PROJECTS ↗</strong></a></p>
 </div>
 
 ---
 
-## What keeps me tinkering
+## 01 / A few favorite directions
 
-| | |
+| **DIRECTION** | **IN PRACTICE** |
 | --- | --- |
-| **Little web worlds** | Interfaces and experiments that are more fun to click around in than to explain. |
-| **Useful personal tools** | Small fixes for music, notes, and everyday digital routines. |
-| **Odd ideas** | The “what if?” projects that deserve to exist outside my head. |
+| `PLAY` | Little web worlds and experiments you can jump straight into. |
+| `MAKE` | Practical tools that make everyday digital life feel a bit easier. |
+| `WANDER` | Projects that follow a curiosity into music, sound, or somewhere unexpected. |
 
-## How I build
+## 02 / How I build
 
-`notice a thing → make a tiny version → try it → keep tweaking`
-
-I work with Claude to explore ideas and iterate on code, then test and refine the result. I like projects that stay personal: small enough to be playful, useful enough to come back to.
-
----
-
-<div align="center">
-  <sub>Small ideas, made real.</sub>
-</div>
+I build with Claude Code from the first sketch through the final polish.
